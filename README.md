@@ -14,9 +14,9 @@ I am a multi-cloud certified IT professional with 4 years and 10 months of exper
 | --- | --- | --- |
 | [Highly Available & Scalable AWS Web Infrastructure](https://github.com/srujana098/AWS-highly-available-web-infrastructure) | Multi-AZ deployment, EC2 Auto Scaling, load balancing, health checks, CloudWatch and custom-domain HTTPS. Demonstrated 50% compute-capacity increase during scale-out testing. | Completed |
 | [Enterprise AI Knowledge Assistant](https://github.com/srujana098/Enterprise-AI-Knowledge-Assistant) | Amazon Bedrock Knowledge Bases, RAG, S3, IAM, monitoring and a deployed Streamlit interface with document citations. Private demo by invitation. | Completed proof of concept |
-| [AI-Driven AWS Infrastructure & Automation Platform](https://github.com/srujana098/ai-driven-aws-cloud-infrastructure-platform) | Staged infrastructure engineering labs with Terraform, Linux, Python, Bash, Docker and documented AWS container experiments. | In progress |
+| Infrastructure automation platform (private development) | Staged Terraform, Linux, Python, Bash, Docker and AWS container labs. Public release is pending a security and evidence review. | In progress — not publicly accessible |
 
-Each repository contains implementation details, architecture or workflow documentation, and validation evidence. Live AWS demos may be paused to manage costs.
+The two public project repositories document implementation, architecture and validation evidence. The private platform is not offered as a public recruiter demo. Live AWS demos may be paused to manage costs.
 
 ## Technical capabilities
 
